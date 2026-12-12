@@ -210,7 +210,9 @@ export default {
         },
         get_average_enjoyment() {
             var enjoyments = [];
-            enjoyments.push(this.level.enjoyment);
+            if (this.level.enjoyment != null){
+                enjoyments.push(this.level.enjoyment);
+            }
             this.level.records.forEach(element => {
                 if(element.enjoyment != null){
                     enjoyments.push(element.enjoyment);
